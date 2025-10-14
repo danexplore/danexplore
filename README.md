@@ -1,3 +1,2 @@
 - 👋 Ola, eu sou Daniel Moreira
 - 👀 Estou Criando alguns projetos em python de acordo com as minhas necessidades e ambições.
-- 🌱 Eu atualmente estou Cursando ADS (2025 - 2027)
